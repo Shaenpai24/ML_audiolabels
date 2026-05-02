@@ -1,0 +1,30 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 362.5099375
+tiers? <exists>
+size = 1
+item []:
+    item [1]:
+        class = "IntervalTier"
+        name = "segments"
+        xmin = 0.0
+        xmax = 362.5099375
+        intervals: size = 4
+        intervals [1]:
+            xmin = 0.0
+            xmax = 298.4
+            text = "s"
+        intervals [2]:
+            xmin = 298.4
+            xmax = 298.752
+            text = "o"
+        intervals [3]:
+            xmin = 298.752
+            xmax = 362.496
+            text = "s"
+        intervals [4]:
+            xmin = 362.496
+            xmax = 362.5099375
+            text = "o"

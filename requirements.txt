@@ -1,0 +1,10 @@
+numpy==1.23.5
+scikit-learn>=1.0
+librosa>=0.9
+soundfile>=0.10
+praatio>=0.4.5
+resemblyzer>=0.1.1
+pydub>=0.25
+tqdm>=4.0
+joblib>=1.0
+ffmpeg-python>=0.2

@@ -1,0 +1,530 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0.0
+xmax = 475.5446875
+tiers? <exists>
+size = 1
+item []:
+    item [1]:
+        class = "IntervalTier"
+        name = "segments"
+        xmin = 0.0
+        xmax = 475.5446875
+        intervals: size = 129
+        intervals [1]:
+            xmin = 0.0
+            xmax = 0.064
+            text = "o"
+        intervals [2]:
+            xmin = 0.064
+            xmax = 3.68
+            text = "s"
+        intervals [3]:
+            xmin = 3.68
+            xmax = 4.128
+            text = "o"
+        intervals [4]:
+            xmin = 4.128
+            xmax = 26.368
+            text = "t"
+        intervals [5]:
+            xmin = 26.368
+            xmax = 27.04
+            text = "o"
+        intervals [6]:
+            xmin = 27.04
+            xmax = 29.184
+            text = "s"
+        intervals [7]:
+            xmin = 29.184
+            xmax = 29.888
+            text = "o"
+        intervals [8]:
+            xmin = 29.888
+            xmax = 31.264
+            text = "s"
+        intervals [9]:
+            xmin = 31.264
+            xmax = 33.472
+            text = "o"
+        intervals [10]:
+            xmin = 33.472
+            xmax = 35.488
+            text = "t"
+        intervals [11]:
+            xmin = 35.488
+            xmax = 35.84
+            text = "o"
+        intervals [12]:
+            xmin = 35.84
+            xmax = 41.536
+            text = "t"
+        intervals [13]:
+            xmin = 41.536
+            xmax = 42.176
+            text = "o"
+        intervals [14]:
+            xmin = 42.176
+            xmax = 45.472
+            text = "s"
+        intervals [15]:
+            xmin = 45.472
+            xmax = 46.336
+            text = "o"
+        intervals [16]:
+            xmin = 46.336
+            xmax = 52.928
+            text = "s"
+        intervals [17]:
+            xmin = 52.928
+            xmax = 53.824
+            text = "o"
+        intervals [18]:
+            xmin = 53.824
+            xmax = 72.832
+            text = "t"
+        intervals [19]:
+            xmin = 72.832
+            xmax = 73.152
+            text = "o"
+        intervals [20]:
+            xmin = 73.152
+            xmax = 80.384
+            text = "t"
+        intervals [21]:
+            xmin = 80.384
+            xmax = 82.176
+            text = "o"
+        intervals [22]:
+            xmin = 82.176
+            xmax = 84.32
+            text = "s"
+        intervals [23]:
+            xmin = 84.32
+            xmax = 85.536
+            text = "o"
+        intervals [24]:
+            xmin = 85.536
+            xmax = 86.464
+            text = "s"
+        intervals [25]:
+            xmin = 86.464
+            xmax = 86.784
+            text = "o"
+        intervals [26]:
+            xmin = 86.784
+            xmax = 91.904
+            text = "s"
+        intervals [27]:
+            xmin = 91.904
+            xmax = 92.512
+            text = "o"
+        intervals [28]:
+            xmin = 92.512
+            xmax = 96.416
+            text = "t"
+        intervals [29]:
+            xmin = 96.416
+            xmax = 97.664
+            text = "o"
+        intervals [30]:
+            xmin = 97.664
+            xmax = 98.944
+            text = "s"
+        intervals [31]:
+            xmin = 98.944
+            xmax = 99.712
+            text = "o"
+        intervals [32]:
+            xmin = 99.712
+            xmax = 125.056
+            text = "t"
+        intervals [33]:
+            xmin = 125.056
+            xmax = 125.44
+            text = "o"
+        intervals [34]:
+            xmin = 125.44
+            xmax = 127.68
+            text = "s"
+        intervals [35]:
+            xmin = 127.68
+            xmax = 128.032
+            text = "o"
+        intervals [36]:
+            xmin = 128.032
+            xmax = 131.68
+            text = "s"
+        intervals [37]:
+            xmin = 131.68
+            xmax = 132.0
+            text = "o"
+        intervals [38]:
+            xmin = 132.0
+            xmax = 134.048
+            text = "s"
+        intervals [39]:
+            xmin = 134.048
+            xmax = 134.72
+            text = "o"
+        intervals [40]:
+            xmin = 134.72
+            xmax = 137.824
+            text = "s"
+        intervals [41]:
+            xmin = 137.824
+            xmax = 138.304
+            text = "o"
+        intervals [42]:
+            xmin = 138.304
+            xmax = 150.08
+            text = "t"
+        intervals [43]:
+            xmin = 150.08
+            xmax = 150.528
+            text = "o"
+        intervals [44]:
+            xmin = 150.528
+            xmax = 151.488
+            text = "s"
+        intervals [45]:
+            xmin = 151.488
+            xmax = 151.84
+            text = "o"
+        intervals [46]:
+            xmin = 151.84
+            xmax = 153.92
+            text = "t"
+        intervals [47]:
+            xmin = 153.92
+            xmax = 154.336
+            text = "o"
+        intervals [48]:
+            xmin = 154.336
+            xmax = 154.656
+            text = "s"
+        intervals [49]:
+            xmin = 154.656
+            xmax = 155.36
+            text = "o"
+        intervals [50]:
+            xmin = 155.36
+            xmax = 162.112
+            text = "t"
+        intervals [51]:
+            xmin = 162.112
+            xmax = 162.784
+            text = "o"
+        intervals [52]:
+            xmin = 162.784
+            xmax = 166.08
+            text = "s"
+        intervals [53]:
+            xmin = 166.08
+            xmax = 166.88
+            text = "o"
+        intervals [54]:
+            xmin = 166.88
+            xmax = 190.336
+            text = "t"
+        intervals [55]:
+            xmin = 190.336
+            xmax = 190.656
+            text = "o"
+        intervals [56]:
+            xmin = 190.656
+            xmax = 193.024
+            text = "s"
+        intervals [57]:
+            xmin = 193.024
+            xmax = 193.472
+            text = "o"
+        intervals [58]:
+            xmin = 193.472
+            xmax = 205.504
+            text = "t"
+        intervals [59]:
+            xmin = 205.504
+            xmax = 205.92
+            text = "o"
+        intervals [60]:
+            xmin = 205.92
+            xmax = 230.304
+            text = "t"
+        intervals [61]:
+            xmin = 230.304
+            xmax = 230.848
+            text = "o"
+        intervals [62]:
+            xmin = 230.848
+            xmax = 273.664
+            text = "t"
+        intervals [63]:
+            xmin = 273.664
+            xmax = 274.464
+            text = "o"
+        intervals [64]:
+            xmin = 274.464
+            xmax = 275.648
+            text = "s"
+        intervals [65]:
+            xmin = 275.648
+            xmax = 276.032
+            text = "o"
+        intervals [66]:
+            xmin = 276.032
+            xmax = 285.216
+            text = "t"
+        intervals [67]:
+            xmin = 285.216
+            xmax = 285.6
+            text = "o"
+        intervals [68]:
+            xmin = 285.6
+            xmax = 287.488
+            text = "s"
+        intervals [69]:
+            xmin = 287.488
+            xmax = 288.448
+            text = "o"
+        intervals [70]:
+            xmin = 288.448
+            xmax = 289.696
+            text = "s"
+        intervals [71]:
+            xmin = 289.696
+            xmax = 290.24
+            text = "o"
+        intervals [72]:
+            xmin = 290.24
+            xmax = 293.984
+            text = "s"
+        intervals [73]:
+            xmin = 293.984
+            xmax = 294.432
+            text = "o"
+        intervals [74]:
+            xmin = 294.432
+            xmax = 295.84
+            text = "s"
+        intervals [75]:
+            xmin = 295.84
+            xmax = 296.224
+            text = "o"
+        intervals [76]:
+            xmin = 296.224
+            xmax = 301.472
+            text = "s"
+        intervals [77]:
+            xmin = 301.472
+            xmax = 301.856
+            text = "o"
+        intervals [78]:
+            xmin = 301.856
+            xmax = 308.096
+            text = "t"
+        intervals [79]:
+            xmin = 308.096
+            xmax = 309.312
+            text = "o"
+        intervals [80]:
+            xmin = 309.312
+            xmax = 311.168
+            text = "t"
+        intervals [81]:
+            xmin = 311.168
+            xmax = 313.056
+            text = "o"
+        intervals [82]:
+            xmin = 313.056
+            xmax = 316.416
+            text = "s"
+        intervals [83]:
+            xmin = 316.416
+            xmax = 316.736
+            text = "o"
+        intervals [84]:
+            xmin = 316.736
+            xmax = 320.416
+            text = "s"
+        intervals [85]:
+            xmin = 320.416
+            xmax = 321.152
+            text = "o"
+        intervals [86]:
+            xmin = 321.152
+            xmax = 327.264
+            text = "s"
+        intervals [87]:
+            xmin = 327.264
+            xmax = 328.16
+            text = "o"
+        intervals [88]:
+            xmin = 328.16
+            xmax = 335.68
+            text = "s"
+        intervals [89]:
+            xmin = 335.68
+            xmax = 336.32
+            text = "o"
+        intervals [90]:
+            xmin = 336.32
+            xmax = 349.696
+            text = "s"
+        intervals [91]:
+            xmin = 349.696
+            xmax = 350.048
+            text = "o"
+        intervals [92]:
+            xmin = 350.048
+            xmax = 355.968
+            text = "t"
+        intervals [93]:
+            xmin = 355.968
+            xmax = 357.44
+            text = "o"
+        intervals [94]:
+            xmin = 357.44
+            xmax = 360.8
+            text = "t"
+        intervals [95]:
+            xmin = 360.8
+            xmax = 361.152
+            text = "o"
+        intervals [96]:
+            xmin = 361.152
+            xmax = 363.296
+            text = "t"
+        intervals [97]:
+            xmin = 363.296
+            xmax = 363.872
+            text = "o"
+        intervals [98]:
+            xmin = 363.872
+            xmax = 364.8
+            text = "s"
+        intervals [99]:
+            xmin = 364.8
+            xmax = 365.248
+            text = "o"
+        intervals [100]:
+            xmin = 365.248
+            xmax = 379.2
+            text = "t"
+        intervals [101]:
+            xmin = 379.2
+            xmax = 379.616
+            text = "o"
+        intervals [102]:
+            xmin = 379.616
+            xmax = 383.936
+            text = "s"
+        intervals [103]:
+            xmin = 383.936
+            xmax = 384.672
+            text = "o"
+        intervals [104]:
+            xmin = 384.672
+            xmax = 389.888
+            text = "s"
+        intervals [105]:
+            xmin = 389.888
+            xmax = 390.24
+            text = "o"
+        intervals [106]:
+            xmin = 390.24
+            xmax = 405.248
+            text = "t"
+        intervals [107]:
+            xmin = 405.248
+            xmax = 405.6
+            text = "o"
+        intervals [108]:
+            xmin = 405.6
+            xmax = 406.528
+            text = "s"
+        intervals [109]:
+            xmin = 406.528
+            xmax = 406.912
+            text = "o"
+        intervals [110]:
+            xmin = 406.912
+            xmax = 422.816
+            text = "t"
+        intervals [111]:
+            xmin = 422.816
+            xmax = 423.616
+            text = "o"
+        intervals [112]:
+            xmin = 423.616
+            xmax = 434.464
+            text = "t"
+        intervals [113]:
+            xmin = 434.464
+            xmax = 435.008
+            text = "o"
+        intervals [114]:
+            xmin = 435.008
+            xmax = 441.952
+            text = "s"
+        intervals [115]:
+            xmin = 441.952
+            xmax = 442.304
+            text = "o"
+        intervals [116]:
+            xmin = 442.304
+            xmax = 449.28
+            text = "t"
+        intervals [117]:
+            xmin = 449.28
+            xmax = 449.6
+            text = "o"
+        intervals [118]:
+            xmin = 449.6
+            xmax = 455.072
+            text = "t"
+        intervals [119]:
+            xmin = 455.072
+            xmax = 455.488
+            text = "o"
+        intervals [120]:
+            xmin = 455.488
+            xmax = 457.344
+            text = "t"
+        intervals [121]:
+            xmin = 457.344
+            xmax = 458.336
+            text = "o"
+        intervals [122]:
+            xmin = 458.336
+            xmax = 459.872
+            text = "s"
+        intervals [123]:
+            xmin = 459.872
+            xmax = 460.224
+            text = "o"
+        intervals [124]:
+            xmin = 460.224
+            xmax = 462.688
+            text = "t"
+        intervals [125]:
+            xmin = 462.688
+            xmax = 463.136
+            text = "o"
+        intervals [126]:
+            xmin = 463.136
+            xmax = 466.208
+            text = "s"
+        intervals [127]:
+            xmin = 466.208
+            xmax = 466.624
+            text = "o"
+        intervals [128]:
+            xmin = 466.624
+            xmax = 475.424
+            text = "t"
+        intervals [129]:
+            xmin = 475.424
+            xmax = 475.5446875
+            text = "o"
